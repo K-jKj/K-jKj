@@ -16,8 +16,6 @@
 
 ---
 
-<img align="right" width="38%" src="https://github-readme-stats.vercel.app/api/top-langs?username=k-jkj&show_icons=true&locale=en&layout=compact&theme=default" alt="Top languages"/>
-
 ### 🧠 Who I am
 
 Self-taught dev from **Accra, Ghana** 🇬🇭
