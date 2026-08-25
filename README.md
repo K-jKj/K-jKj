@@ -2,7 +2,7 @@
 
 # Sterling Awuley Tetteh
 
-***Curious by default. Building to learn. Better than yesterday — always.***
+***Curious by default. Building to learn. Better than yesterday, always.***
 
 <br>
 
@@ -12,15 +12,15 @@
 &nbsp;&nbsp;&nbsp;
 [![LeetCode](https://img.shields.io/badge/LeetCode-ko__jol-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/ko_jol)
 
+<br><br>
+
+## 🧠 Who I Am
+
 </div>
 
----
+Self-taught developer from **Accra, Ghana** 🇬🇭
 
-### 🧠 Who I am
-
-Self-taught dev from **Accra, Ghana** 🇬🇭
-
-Curiosity isn't a trait — it's my **operating system.**
+Curiosity isn't a trait. It's my operating system.
 
 My loop looks like this:
 
@@ -28,38 +28,33 @@ My loop looks like this:
 explore → build → break → debug → repeat
 ```
 
-*Free time?* That's just bonus study time with snacks.
+Free time? That's just bonus study time, with snacks.
 
-<br clear="right"/>
-
----
+<br>
 
 <div align="center">
 
-### 🎯 The Goal
+## 🎯 The Goal
 
-*Every single day.*
-
-**Be a better developer than I was yesterday.**
+**Be a better developer than I was yesterday. Every single day.**
 
 ~~Next week.~~ &nbsp; ~~When I feel ready.~~ &nbsp; **Yesterday.**
 
 </div>
 
----
+<br>
 
 > 💀 **Real talk**
 >
-> I have a GitHub graveyard of half-finished projects.
-> Some are terrible. Most never got a README. But every single one taught me something.
+> I have a GitHub graveyard of half-finished projects. Some are terrible. Most never got a README. But every single one taught me something.
 >
-> *The finished ones exist. We just don't make them the personality.* 😭
+> The finished ones exist too. We just don't make them the personality. 😭
 
----
+<br>
 
 <div align="center">
 
-## 🚀 Currently learning
+## 🚀 Currently Learning
 
 <br>
 
@@ -83,13 +78,9 @@ explore → build → break → debug → repeat
 &nbsp;&nbsp;&nbsp;
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white)
 
-</div>
+<br><br>
 
----
-
-<div align="center">
-
-## 🛠️ Tech I actually know
+## 🛠️ Tech I Actually Know
 
 <br>
 
@@ -119,27 +110,19 @@ explore → build → break → debug → repeat
 &nbsp;&nbsp;&nbsp;
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-</div>
+<br><br>
 
----
-
-<div align="center">
-
-## 🔍 Currently exploring
+## 🔍 Currently Exploring
 
 <br>
 
 ![n8n](https://img.shields.io/badge/n8n-FF6B6B?style=for-the-badge&logoColor=white)
 
-</div>
+<br><br>
 
 ---
 
-<div align="center">
-
 **🇬🇭 Built from Accra, Ghana**
-
-<br>
 
 *Always curious. Always building. Always a version better than yesterday.*
 
