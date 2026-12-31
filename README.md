@@ -1,16 +1,14 @@
 <div align="center">
 
-<h1>Sterling Awuley Tetteh</h1>
-
-<p>
-  <strong>Backend & Full-Stack Developer</strong>
-</p>
-
-<p>Accra, Ghana</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./masthead-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./masthead-light.svg">
+  <img src="./masthead-light.svg" alt="Sterling Awuley Tetteh, Backend and Full-Stack Developer, Accra, Ghana">
+</picture>
 
 <p>
   <a href="https://linkedin.com/in/sterling-awuley">
-    <img src="https://img.shields.io/badge/LinkedIn-30363D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-30363D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
   </a>
   <a href="https://codeforces.com/profile/lli2n">
     <img src="https://img.shields.io/badge/Codeforces-30363D?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
@@ -20,13 +18,9 @@
   </a>
 </p>
 
-<br>
-
 <sub>CURIOUS BY DEFAULT · BUILDING TO LEARN</sub>
 
 </div>
-
-<br>
 
 ## A little about me
 
@@ -42,8 +36,6 @@ and writing software that is reliable and maintainable.
 Outside of building applications, I spend time solving
 algorithmic problems, exploring new technologies, and
 occasionally starting more projects than I finish.
-
-<br>
 
 ## Technologies
 
@@ -68,7 +60,7 @@ occasionally starting more projects than I finish.
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-30363D?style=flat-square&logo=reactquery&logoColor=FF4154)
 ![TanStack Router](https://img.shields.io/badge/TanStack_Router-30363D?style=flat-square)
 ![HTML](https://img.shields.io/badge/HTML5-30363D?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS3-30363D?style=flat-square&logo=css3&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-30363D?style=flat-square&logo=css&logoColor=white)
 
 #### Databases & Infrastructure
 
@@ -86,8 +78,6 @@ occasionally starting more projects than I finish.
 ![Postman](https://img.shields.io/badge/Postman-30363D?style=flat-square&logo=postman&logoColor=FF6C37)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-30363D?style=flat-square&logo=claude&logoColor=D97757)
 
-<br>
-
 ## Beyond the stack
 
 | Area | Interests |
@@ -98,15 +88,11 @@ occasionally starting more projects than I finish.
 | Developer tooling | Automation, AI-assisted engineering |
 | Computer science | Algorithms, data structures, operating systems |
 
-<br>
-
 ## Currently exploring
 
 How to make the software development process itself more
 reliable through better tooling, automated verification,
 and engineering practices.
-
-<br>
 
 ---
 
